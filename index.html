@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ranjh Future tech School | Sector-12, spycoridore, online</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <nav class="navbar container">
+            <div class="logo">
+                <h1 class="school-name">Ranjh <span class="blue-text">Future</span> tech School</h1>
+                <p class="tagline">spycoridore, cyberpunk 2077</p>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About BFS</a></li>
+                <li><a href="#admissions">Admissions</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="mobile-toggle" id="mobileToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero-slider" id="home">
+        <div class="slides">
+            <div class="slide active" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-content">
+                    <h2>Empowering the Next Generation</h2>
+                    <p>Admissions Open for Session 2026-27 | Nursery to Class 12 (CBSE)</p>
+                    <a href="#admissions" class="cta-button">Start Admission Process</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1523050853064-dbad350c746b?auto=format&fit=crop&w=1920&q=80');">
+                <div class="hero-content">
+                    <h2>Academic Excellence in Lucknow</h2>
+                    <p>Under the Guidance of Principal Mrs. Anjali Sharma (18 Years Exp.)</p>
+                    <a href="#about" class="cta-button">Learn Our Philosophy</a>
+                </div>
+            </div>
+        </div>
+        <div class="slider-nav">
+            <button id="prevSlide"><i class="fas fa-chevron-left"></i></button>
+            <button id="nextSlide"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section class="about-section" id="about">
+        <div class="container about-flex">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1544717297-fa154da09f9b?auto=format&fit=crop&w=600&q=80" alt="Principal Anjali Sharma">
+                <div class="experience-badge">18 Years Experience</div>
+            </div>
+            <div class="about-text">
+                <h3>Leadership Message</h3>
+                <h4>Mrs. Anjali Sharma, Principal</h4>
+                <p>Bright Future School stands as a beacon of quality education in Aliganj. Our holistic approach ensures that every child, from Nursery to Class 12, receives a balanced blend of academic rigor and character building.</p>
+                <p>We are dedicated to the CBSE curriculum, fostering a spirit of enquiry and innovation. Our mission is to prepare students not just for exams, but for life itself, ensuring they are "good and smart" citizens of tomorrow.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="admission-section" id="admissions">
+        <div class="container">
+            <h2 class="section-title">Admission Desk 2026</h2>
+            <div class="grid-2">
+                <div class="fee-card">
+                    <h3>Academic Fee Structure</h3>
+                    <table class="fee-table">
+                        <thead>
+                            <tr>
+                                <th>Class Group</th>
+                                <th>Annual Fee</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Nursery & Pre-Primary</td>
+                                <td>₹24,000</td>
+                            </tr>
+                            <tr>
+                                <td>Class 1 to 5</td>
+                                <td>₹30,000</td>
+                            </tr>
+                            <tr>
+                                <td>Class 6 to 10</td>
+                                <td>₹36,000</td>
+                            </tr>
+                            <tr>
+                                <td>Class 11 to 12 (CBSE)</td>
+                                <td>₹48,000</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="admission-form-container">
+                    <h3>Admission Inquiry</h3>
+                    <form action="https://formspree.io/f/your-id" method="POST" id="admissionForm">
+                        <input type="hidden" name="tracking_code" value="DemoNetwork_BrightFuture2026">
+                        
+                        <div class="input-group">
+                            <input type="text" name="student_name" placeholder="Student Full Name" required>
+                        </div>
+                        <div class="input-group">
+                            <select name="class_applied" required>
+                                <option value="">Select Class</option>
+                                <option value="Nursery">Nursery</option>
+                                <option value="1-5">Class 1-5</option>
+                                <option value="6-10">Class 6-10</option>
+                                <option value="11-12">Class 11-12</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <input type="tel" name="phone" placeholder="Parent Contact Number" required>
+                        </div>
+                        <div class="input-group">
+                            <textarea name="message" placeholder="Special Requests or Inquiries"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Apply Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="facilities-section" id="facilities">
+        <div class="container">
+            <h2 class="section-title">Campus Facilities</h2>
+            <div class="masonry-gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=500&q=80" alt="Robotics Lab">
+                    <div class="overlay"><span>Advanced Robotics Lab</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=80" alt="Smart Classrooms">
+                    <div class="overlay"><span>Smart Classrooms</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1541339907198-e08756eaa58f?auto=format&fit=crop&w=500&q=80" alt="Library">
+                    <div class="overlay"><span>Digital Library</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=500&q=80" alt="Sports Grounds">
+                    <div class="overlay"><span>Lush Playgrounds</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h5>Bright Future School</h5>
+                <p>Sector-12, Aliganj, Lucknow, UP</p>
+                <p>Affiliated to CBSE, New Delhi</p>
+            </div>
+            <div class="footer-col">
+                <h5>Contact Us</h5>
+                <p><i class="fas fa-phone"></i> +91 7518892291</p>
+                <p><i class="fas fa-envelope"></i> admin@brightfuturelko.edu</p>
+            </div>
+            <div class="footer-col">
+                <h5>Social Links</h5>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Bright Future School Lucknow. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/917518892291" class="whatsapp-btn" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">Quick Chat</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
